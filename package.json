@@ -15,7 +15,7 @@
   "author": "willarchen <willarchen@163.com>",
   "license": "MIT",
   "dependencies": {
-    "@babel/core": "^7.10.4",
+    "@babel/core": "^8.0.1",
     "@babel/preset-env": "^7.10.4",
     "@babel/types": "^7.10.4",
     "babylon": "^6.18.0",
