@@ -17,7 +17,7 @@
   "dependencies": {
     "@babel/core": "^7.10.4",
     "@babel/preset-env": "^7.10.4",
-    "@babel/types": "^7.10.4",
+    "@babel/types": "^8.0.5",
     "babylon": "^6.18.0",
     "escodegen": "^2.1.0",
     "esprima": "^4.0.1",
